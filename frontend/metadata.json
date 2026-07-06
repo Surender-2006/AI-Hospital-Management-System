@@ -1,0 +1,9 @@
+
+{
+  "name": "AuraGuard: Smart Hospital Control Tower",
+  "description": "A mission-critical hospital readiness portal featuring real-time bed monitoring, AI-driven emergency triage, and specialist workload balancing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
